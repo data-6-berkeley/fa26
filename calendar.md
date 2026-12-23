@@ -5,6 +5,9 @@ description: Class schedule.
 nav_order: 3
 ---
 
+{: .warning }
+⚠️ This content is archived and retained exclusively for reference. [Find current offerings.](https://data6.org/)
+
 # Calendar
 
 {: .fs-4}
