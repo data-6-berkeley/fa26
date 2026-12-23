@@ -7,8 +7,8 @@ parent: "&#x1F4DA; Resources"
 published: true
 ---
 
-<!-- {: .warning }
-⚠️ This content is archived as of March 2026 and is retained exclusively for reference. [Find current offerings.](https://data6.org/) -->
+{: .warning }
+⚠️ This content is archived and retained exclusively for reference. [Find current offerings.](https://data6.org/)
 
 # Data 6 Python Cheatsheet
 _This cheat sheet has been modified from the [Data 6 Python Reference](http://data6.org/notes/reference) and includes all of the functions and table methods that you will need for the exams._

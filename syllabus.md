@@ -6,6 +6,9 @@ description: >-
     Course policies and information.
 ---
 
+{: .warning }
+⚠️ This content is archived and retained exclusively for reference. [Find current offerings.](https://data6.org/)
+
 # Syllabus
 {:.no_toc}
 
